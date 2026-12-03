@@ -3,11 +3,11 @@
 [![Latest release](https://img.shields.io/github/v/release/emberyard/idx-releases?label=latest)](../../releases/latest)
 &nbsp;macOS, Apple Silicon · free during the preview
 
-**One Mac app that runs the coding agents you already pay for (Claude, Codex, Gemini, Grok, Cursor, Kimi, OpenCode) side by side, on your own accounts.** No IDX server, no telemetry: your chats stay on your Mac.
+**One Mac app that runs the coding agents you already pay for (Claude, Codex, Gemini, Grok, Cursor, Kimi, OpenCode) side by side, on your own accounts.** No IDX account or cloud service: your chats stay on your Mac. Open source (MIT): [emberyard/idx](https://github.com/emberyard/idx).
 
 Screenshots and the full story: **[idx.irahulsoni.com](https://idx.irahulsoni.com)**
 
-This repository only serves the downloads and the update feed the app reads. The app's source is not here.
+This repository only serves the downloads and the update feed the app reads. The app's source is at [emberyard/idx](https://github.com/emberyard/idx).
 
 ## Download
 
@@ -65,7 +65,7 @@ Open an [issue](../../issues) on this repository. Say which version you run (Hel
 
 ## Privacy
 
-IDX has no server, account or analytics of its own. Each agent CLI talks to its own vendor as it does without IDX. Details: [idx.irahulsoni.com/privacy.html](https://idx.irahulsoni.com/privacy.html).
+IDX has no account and no cloud service of its own, and your prompts, replies, files and project names never leave your Mac through IDX. From version 0.1.96 the app sends one small document of anonymous counts a day (which features were opened, counts per agent, app and macOS version) with a random install id. It is on by default; switch it off in Settings > Data and privacy > Anonymous usage counts, or with `DO_NOT_TRACK=1`. Each agent CLI talks to its own vendor as it does without IDX. Details: [idx.irahulsoni.com/privacy.html](https://idx.irahulsoni.com/privacy.html).
 
 ## Please do not edit the release files
 
